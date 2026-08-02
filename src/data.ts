@@ -9,7 +9,7 @@ export const profile = {
   linkedinLabel: 'LinkedIn',
   portfolio: 'https://pavanmaliportfolio.vercel.app/',
   resumeUrl: '/Pavan_Mali_Resume_.pdf',
-  portraitUrl: '/mybackphoto.png',
+  portraitUrl: '/mybackphoto.jpg',
 };
 
 const si = 'https://cdn.simpleicons.org';
@@ -110,7 +110,7 @@ export const projects = [
   {
     title: 'RoomBridge',
     subtitle: 'Smart Roommate Matching',
-    image: '/RoomBridgeProject.png',
+    image: '/RoomBridgeProject.jpg',
     tags: ['React 18', 'TypeScript', 'Firebase', 'Tailwind', 'Gemini AI'],
     description:
       'Full-stack roommate matching platform with AI compatibility scoring and real-time chat.',
@@ -121,7 +121,7 @@ export const projects = [
   {
     title: 'HackMates',
     subtitle: 'Hackathon Platform',
-    image: '/hackmatesproject.png',
+    image: '/hackmatesproject.jpg',
     tags: ['React 18', 'TypeScript', 'Firebase', 'Tailwind', 'Gemini AI'],
     description: 'AI-powered hackathon discovery and team formation platform.',
     overlay:
@@ -131,7 +131,7 @@ export const projects = [
   {
     title: 'Devnovate X',
     subtitle: 'HackWithIndia',
-    image: '/DevnovateHackwithindiaPrpject.png',
+    image: '/DevnovateHackwithindiaPrpject.jpg',
     tags: ['React', 'Supabase', 'PostgreSQL', 'Tailwind'],
     description: 'Real-time hackathon collaboration platform.',
     overlay:
@@ -141,7 +141,7 @@ export const projects = [
   {
     title: 'CareerMitra',
     subtitle: 'AI-Powered Career Development Platform',
-    image: '/Careermitra.png',
+    image: '/Careermitra.jpg',
     tags: ['React 18', 'TypeScript', 'Firebase', 'Azure OpenAI GPT-4', 'Tailwind', 'Vite'],
     description:
       'Comprehensive platform bridging students/graduates and recruiters through AI-powered career guidance, resume optimization, and interview preparation.',
@@ -152,7 +152,7 @@ export const projects = [
   {
     title: 'PharmaGenAI',
     subtitle: 'Pharmacogenomics AI',
-    image: '/PharmaGenAIProject.png',
+    image: '/PharmaGenAIProject.jpg',
     tags: ['React 18', 'Node.js', 'Express.js', 'Gemini 2.0 Flash', 'AWS'],
     description: 'AI-powered pharmacogenomics app parsing genomic VCF files for drug-gene interactions.',
     overlay:
@@ -162,7 +162,7 @@ export const projects = [
   {
     title: 'MSMEBoost',
     subtitle: 'AI-Powered Business Management Platform for Indian MSMEs',
-    image: '/MSMEBoostproject.png',
+    image: '/MSMEBoostproject.jpg',
     tags: ['React 18', 'TypeScript', 'Firebase', 'Gemini AI', 'Tailwind', 'Recharts'],
     description:
       'Comprehensive real-time business management platform for Indian MSMEs with AI-powered insights, operations tracking, sustainability metrics, and government scheme discovery.',
