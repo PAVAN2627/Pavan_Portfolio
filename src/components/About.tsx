@@ -15,10 +15,10 @@ export function About() {
         }`}
       >
         <div>
-          <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block">
+          <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block text-center md:text-left">
             Background
           </span>
-          <h2 className="font-headline-md text-headline-md text-on-surface mb-6">About Me</h2>
+          <h2 className="font-headline-md text-headline-md text-on-surface mb-6 text-center md:text-left">About Me</h2>
           <p className="text-on-surface-variant mb-6 leading-relaxed">
             I'm a Full Stack Developer specializing in React, TypeScript, and AI-integrated web applications.
             Currently pursuing my Bachelor's in Information Technology, I combine academic rigor with hands-on

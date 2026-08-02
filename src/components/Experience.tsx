@@ -7,7 +7,7 @@ export function Experience() {
   return (
     <section className="py-section-gap" id="experience">
       <div ref={ref} className="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
-        <div className="mb-16">
+        <div className="mb-12 text-center">
           <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block">
             Professional Path
           </span>

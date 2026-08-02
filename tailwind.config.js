@@ -31,7 +31,7 @@ export default {
         full: '0.75rem',
       },
       spacing: {
-        'section-gap': '120px',
+        'section-gap': '60px',
         'container-max': '1200px',
         'margin-mobile': '20px',
         gutter: '32px',
