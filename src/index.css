@@ -3,42 +3,42 @@
 @tailwind utilities;
 
 .dark {
-  --bg: #101415;
-  --surface: #101415;
-  --surface-container: #1d2022;
-  --surface-container-low: #191c1e;
-  --surface-container-high: #272a2c;
-  --surface-container-lowest: #0b0f10;
-  --surface-variant: #323537;
-  --on-surface: #e0e3e5;
-  --on-surface-variant: #b9cbbb;
-  --primary: #f2fff1;
-  --primary-fixed: #5bffa1;
-  --primary-fixed-dim: #00e383;
-  --on-primary: #00391d;
-  --on-primary-fixed: #00210e;
-  --outline: #849586;
-  --outline-variant: #3b4b3e;
+  --bg: #0f1117;
+  --surface: #0f1117;
+  --surface-container: #1a1d27;
+  --surface-container-low: #161820;
+  --surface-container-high: #22253a;
+  --surface-container-lowest: #0a0c12;
+  --surface-variant: #2d3048;
+  --on-surface: #e2e4f0;
+  --on-surface-variant: #a0a8c8;
+  --primary: #eef0ff;
+  --primary-fixed: #6366f1;
+  --primary-fixed-dim: #4f52e0;
+  --on-primary: #1a1d5c;
+  --on-primary-fixed: #ffffff;
+  --outline: #6b70a0;
+  --outline-variant: #2e3258;
   --error: #ffb4ab;
 }
 
 .light {
-  --bg: #f4f7f5;
+  --bg: #f5f6ff;
   --surface: #ffffff;
-  --surface-container: #eef2f0;
-  --surface-container-low: #f4f7f5;
-  --surface-container-high: #e3e8e5;
+  --surface-container: #eceeff;
+  --surface-container-low: #f5f6ff;
+  --surface-container-high: #dfe1ff;
   --surface-container-lowest: #ffffff;
-  --surface-variant: #dfe4e1;
-  --on-surface: #1a1d1e;
-  --on-surface-variant: #414c43;
-  --primary: #006d3c;
-  --primary-fixed: #00713f;
-  --primary-fixed-dim: #008a47;
+  --surface-variant: #d8daff;
+  --on-surface: #11133d;
+  --on-surface-variant: #3a3d6e;
+  --primary: #3730a3;
+  --primary-fixed: #6366f1;
+  --primary-fixed-dim: #4f52e0;
   --on-primary: #ffffff;
   --on-primary-fixed: #ffffff;
-  --outline: #6f7a70;
-  --outline-variant: #c4d0c5;
+  --outline: #5b5ea8;
+  --outline-variant: #c5c7f5;
   --error: #ba1a1a;
 }
 
@@ -61,11 +61,11 @@ body {
 }
 
 .dark .hero-gradient {
-  background: radial-gradient(circle at 50% 50%, rgba(0, 227, 131, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.10) 0%, transparent 70%);
 }
 
 .light .hero-gradient {
-  background: radial-gradient(circle at 50% 50%, rgba(0, 113, 63, 0.06) 0%, transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.07) 0%, transparent 70%);
 }
 
 .timeline-line::before {

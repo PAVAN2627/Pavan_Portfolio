@@ -25,16 +25,11 @@ export function Projects() {
   return (
     <section className="py-section-gap bg-surface-container-low" id="projects">
       <div ref={ref} className="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
-          <div>
-            <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block">
-              Case Studies
-            </span>
-            <h2 className="font-headline-md text-headline-md text-on-surface">Projects</h2>
-          </div>
-          <p className="text-on-surface-variant max-w-md">
-            AI-powered applications engineered for scale, real-time collaboration, and clinical accuracy.
-          </p>
+        <div className="text-center mb-16">
+          <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block">
+            Case Studies
+          </span>
+          <h2 className="font-headline-md text-headline-md text-on-surface">Projects</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
