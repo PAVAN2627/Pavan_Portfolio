@@ -173,69 +173,10 @@ export const projects = [
 ] as const;
 
 export const certificates = [
-  {
-    title: 'Hackathon Winner',
-    org: 'Tutedude Web Hackathon 2025',
-    detail: 'Won 1st place for building an innovative web application.',
-    image: '/tutedude-winner.png',
-    icon: 'emoji_events',
-  },
-  {
-    title: 'Hackathon Winner',
-    org: 'SkillSprint 2025',
-    detail: 'Top performer among 200+ participants.',
-    image: '/skillsprint-winner.png',
-    icon: 'military_tech',
-  },
-  {
-    title: 'Open Source Contributor',
-    org: 'GirlScript Summer of Code 2025',
-    detail: 'Contributed to open-source projects in GSSoC program.',
-    image: '/gssoc-2025.jpg',
-    icon: 'diversity_3',
-  },
-  {
-    title: 'NVIDIA Certification',
-    org: 'Building LLM Applications',
-    detail: 'Certified in Building LLM Applications with Prompt Engineering.',
-    image: '/nvidia-llm.png',
-    icon: 'verified',
-  },
-  {
-    title: 'AWS Summit India 2024',
-    org: 'Amazon Web Services',
-    detail: 'Attended AWS Summit and gained insights into cloud technologies.',
-    image: '/awssummit.jpg',
-    icon: 'cloud',
-  },
-  {
-    title: 'Microsoft Learn AI Skills Challenge',
-    org: 'Microsoft',
-    detail: 'Completed Microsoft Learn AI Skills Challenge program.',
-    image: '/mslearn.jpg',
-    icon: 'school',
-  },
-  {
-    title: 'GenAI Program Certification',
-    org: 'Generative AI Training',
-    detail: 'Completed comprehensive Generative AI training program.',
-    image: '/genai program.jpg',
-    icon: 'auto_awesome',
-  },
-  {
-    title: 'Algoverse Hackathon',
-    org: 'Algorithmic Challenge',
-    detail: 'Competed in Algoverse algorithmic hackathon challenge.',
-    image: '/algoverse.jpg',
-    icon: 'hub',
-  },
-  {
-    title: 'EventEye Hackathon',
-    org: 'Event Management',
-    detail: 'Built innovative event management solution.',
-    image: '/eventeyehack.jpg',
-    icon: 'event',
-  },
+  { title: 'Hackathon Winner',        org: 'Tutedude',                  date: 'Jul 2025', icon: 'emoji_events', image: '/tutedude-winner.png' },
+  { title: 'GenAI Academy',           org: 'Google & Hack2Skill',       date: 'May 2025', icon: 'auto_awesome', image: '/genai program.jpg' },
+  { title: 'Open Source Contributor', org: 'GirlScript Summer of Code', date: '2025',     icon: 'diversity_3',  image: '/gssoc-2025.jpg' },
+  { title: 'SkillSprint Runner Up',   org: 'Skillected',                date: 'Nov 2025', icon: 'military_tech', image: '/skillsprint-winner.png' },
 ] as const;
 
 export const education = [

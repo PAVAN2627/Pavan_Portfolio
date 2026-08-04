@@ -38,7 +38,7 @@ export function Projects() {
               key={project.title}
               onClick={() => setSelected(project)}
               className={`group text-left bg-surface-container rounded-2xl overflow-hidden shadow-sm transition-all duration-700 hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:translate-y-[-6px] border border-outline-variant/20 cursor-pointer ${
-                visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'
               }`}
               style={{ transitionDelay: `${idx * 80}ms` }}
             >

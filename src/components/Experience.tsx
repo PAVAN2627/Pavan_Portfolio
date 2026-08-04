@@ -17,9 +17,10 @@ export function Experience() {
           {experiences.map((exp) => (
             <div
               key={exp.role}
-              className={`experience-card bg-surface-container-low border-l-4 border-outline-variant/30 p-8 rounded-r-2xl transition-all duration-700 ${
-                visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+              className={`experience-card bg-surface-container-low border-l-4 border-primary-fixed/40 p-8 rounded-r-2xl transition-all duration-700 ${
+                visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'
               }`}
+              style={{ transitionDelay: '150ms' }}
             >
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
                 <div>

@@ -19,7 +19,7 @@ export function Skills() {
             <div
               key={category.title}
               className={`transition-all duration-700 ${
-                visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'
               }`}
               style={{ transitionDelay: `${idx * 100}ms` }}
             >

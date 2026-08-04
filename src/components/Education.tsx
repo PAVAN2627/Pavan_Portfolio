@@ -8,15 +8,17 @@ export function Education() {
     <section className="py-section-gap" id="education">
       <div
         ref={ref}
-        className={`max-w-container-max mx-auto px-margin-mobile md:px-gutter transition-all duration-700 ${
-          visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-        }`}
+        className="max-w-container-max mx-auto px-margin-mobile md:px-gutter transition-all duration-700"
       >
         <div>
           <h2 className="font-headline-md text-headline-md text-on-surface mb-12 text-center">Education</h2>
-          <div className="relative timeline-line pl-10 space-y-12">
-            {education.map((edu) => (
-              <div key={edu.degree} className="relative">
+          <div className="relative timeline-line pl-10 space-y-12 max-w-2xl mx-auto">
+            {education.map((edu, idx) => (
+              <div
+                key={edu.degree}
+                className={`relative transition-all duration-700 ${visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'}`}
+                style={{ transitionDelay: `${idx * 150}ms` }}
+              >
                 <div
                   className={`absolute -left-[37px] top-1 w-4 h-4 rounded-full border-4 border-surface-container ${
                     edu.active

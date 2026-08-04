@@ -10,11 +10,9 @@ export function About() {
     <section className="py-section-gap" id="about">
       <div
         ref={ref}
-        className={`max-w-container-max mx-auto px-margin-mobile md:px-gutter grid md:grid-cols-2 gap-16 items-center transition-all duration-700 ${
-          visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-        }`}
+        className="max-w-container-max mx-auto px-margin-mobile md:px-gutter grid md:grid-cols-2 gap-16 items-center"
       >
-        <div>
+        <div className={`transition-all duration-700 delay-100 ${visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'}`}>
           <span className="font-code-label text-code-label text-primary-fixed tracking-widest uppercase mb-4 block text-center md:text-left">
             Background
           </span>
@@ -48,7 +46,7 @@ export function About() {
             </a>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-4">
+        <div className={`grid grid-cols-2 gap-4 transition-all duration-700 delay-300 ${visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-12'}`}>
           {stats.map((stat, idx) => (
             <div
               key={stat.label}
